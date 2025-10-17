@@ -1,0 +1,16 @@
+.st-emotion-cache-j5r0tf{
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background: #7E99AB;
+}
+.diagnosis {
+    color: #fff;
+    padding: 0.2em 0.5rem;
+    border-radius: 0.5em;
+}
+.diagnosis.benign{
+    background: #01DB4B;
+}
+.diagnosis.malicious{
+    background: rgb(232, 10, 10);
+}
